@@ -17,16 +17,17 @@ A modern web application featuring specialized calculators for **War Robots** co
 - **Upgrade Cost Calculators**
   - [Robot](https://kokhong1995.github.io/warrobots-calculator/progression/robot-upgrade-costs.html)
   - [Robot Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/robot-weapon-upgrade-costs.html)
-  - [Ultimate Robot](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-robot-upgrade-costs.html)
-  - [Ultimate Robot Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-robot-weapon-upgrade-costs.html)
   - [Robot Pilot](https://kokhong1995.github.io/warrobots-calculator/progression/robot-pilot-upgrade-costs.html)
-  - [Titan Pilot](https://kokhong1995.github.io/warrobots-calculator/progression/titan-pilot-upgrade-costs.html)
   - [Titan](https://kokhong1995.github.io/warrobots-calculator/progression/titan-upgrade-costs.html)
   - [Titan Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/titan-weapon-upgrade-costs.html)
-  - [Ultimate Titan](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-titan-upgrade-costs.html)
-  - [Ultimate Titan Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-titan-weapon-upgrade-costs.html)
+  - [Titan Pilot](https://kokhong1995.github.io/warrobots-calculator/progression/titan-pilot-upgrade-costs.html)
   - [Drone](https://kokhong1995.github.io/warrobots-calculator/progression/drone-upgrade-costs.html)
   - [Mothership](https://kokhong1995.github.io/warrobots-calculator/progression/mothership-upgrade-costs.html)
+  - [Ultimate Robot](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-robot-upgrade-costs.html)
+  - [Ultimate Robot Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-robot-weapon-upgrade-costs.html)
+  - [Ultimate Titan](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-titan-upgrade-costs.html)
+  - [Ultimate Titan Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-titan-weapon-upgrade-costs.html)
+  - [Clan Starbase](https://kokhong1995.github.io/warrobots-calculator/progression/clan-starbase-upgrade-costs.html)
 - **Others**
   - [Black Market Superchest Calculator](https://kokhong1995.github.io/warrobots-calculator/others/black-market-superchest.html)
 
