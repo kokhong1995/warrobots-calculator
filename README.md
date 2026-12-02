@@ -61,5 +61,6 @@ Got questions, feature requests, or bug reports? Join our Discord community to c
 
 ## 🙏 Acknowledgements
 
-* **cosmikro** – For providing the War Robots Upgrade Cost Combined Table.
-* **Contributors & WR Calculator Discord members** – For sharing in-game data, screenshots, and ongoing support.
+* **cosmikro** – For providing the [War Robots Upgrade Cost Combined Table](https://docs.google.com/spreadsheets/d/109bnbVuAEBO55CcHUYFz55o3f_DGBbcXtB5vuOC8kxU/edit?gid=454336402#gid=454336402).
+* **WR Calculator Discord Contributors** – For sharing ideas, feedback, and in-game screenshots to help improve the calculator.
+* **Members of the WR Calculator Discord** – For their constant support and energy.
