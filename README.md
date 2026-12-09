@@ -11,8 +11,8 @@ A modern web application featuring specialized calculators for **War Robots** co
 - **Leaderboard Calculators**
   - [Fight To The Death](https://kokhong1995.github.io/warrobots-calculator/leaderboard/fight-to-the-death.html)
   - [Pilot Rush](https://kokhong1995.github.io/warrobots-calculator/leaderboard/pilot-rush.html)
-  - [Titanic Training](https://kokhong1995.github.io/warrobots-calculator/leaderboard/titanic-training.html)
   - [Titanic Efforts](https://kokhong1995.github.io/warrobots-calculator/leaderboard/titanic-efforts.html)
+  - [Titanic Training](https://kokhong1995.github.io/warrobots-calculator/leaderboard/titanic-training.html)
   - [Stunning Drones](https://kokhong1995.github.io/warrobots-calculator/leaderboard/stunning-drones.html)
 - **Upgrade Cost Calculators**
   - [Robot](https://kokhong1995.github.io/warrobots-calculator/progression/robot-upgrade-costs.html)
