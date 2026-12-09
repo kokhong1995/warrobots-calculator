@@ -1,6 +1,6 @@
-import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.18.9';
-import { resetInputs, updateNumberInput, handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.18.9';
-import { applyUpgradeDiscountPercentage } from '/warrobots-calculator/js/modifier-helper.js?v=1.18.9';
+import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.18.11';
+import { resetInputs, updateNumberInput, handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.18.11';
+import { applyUpgradeDiscountPercentage } from '/warrobots-calculator/js/modifier-helper.js?v=1.18.11';
 
 function updateInputValue(eventType, inputId) {
     updateNumberInput(eventType, inputId, syncData);
@@ -121,7 +121,7 @@ function init() {
             resetModifiers();
         }
         if (e.target.matches('.dropdown-item')) {
-            resetInputs(['#inputUpgradeDiscountPercentage'], toInt(e.target.dataset.value), syncData);
+            resetInputs(['#' + e.target.dataset.parent], toInt(e.target.dataset.value), syncData);
         }
         if (e.target.matches('#buttonResetT4WeaponUpgrades')) {
             resetUpgrades(0);
