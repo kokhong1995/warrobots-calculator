@@ -8,13 +8,13 @@ A modern web application featuring specialized calculators for **War Robots** co
 
 ## 🛠️ Features
 
-- **Leaderboard Calculators**
+- **Leaderboard**
   - [Fight To The Death](https://kokhong1995.github.io/warrobots-calculator/leaderboard/fight-to-the-death.html)
   - [Pilot Rush](https://kokhong1995.github.io/warrobots-calculator/leaderboard/pilot-rush.html)
   - [Titanic Efforts](https://kokhong1995.github.io/warrobots-calculator/leaderboard/titanic-efforts.html)
   - [Titanic Training](https://kokhong1995.github.io/warrobots-calculator/leaderboard/titanic-training.html)
   - [Stunning Drones](https://kokhong1995.github.io/warrobots-calculator/leaderboard/stunning-drones.html)
-- **Upgrade Cost Calculators**
+- **Progression**
   - [Robot](https://kokhong1995.github.io/warrobots-calculator/progression/robot-upgrade-costs.html)
   - [Robot Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/robot-weapon-upgrade-costs.html)
   - [Robot Pilot](https://kokhong1995.github.io/warrobots-calculator/progression/robot-pilot-upgrade-costs.html)
@@ -28,8 +28,9 @@ A modern web application featuring specialized calculators for **War Robots** co
   - [Ultimate Titan](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-titan-upgrade-costs.html)
   - [Ultimate Titan Weapon](https://kokhong1995.github.io/warrobots-calculator/progression/ultimate-titan-weapon-upgrade-costs.html)
   - [Clan Starbase](https://kokhong1995.github.io/warrobots-calculator/progression/clan-starbase-upgrade-costs.html)
+  - [Clan Perk Maintenance](https://kokhong1995.github.io/warrobots-calculator/progression/clan-perk-maintenance-costs.html)
 - **Others**
-  - [Black Market Superchest Calculator](https://kokhong1995.github.io/warrobots-calculator/others/black-market-superchest.html)
+  - [Black Market Superchest](https://kokhong1995.github.io/warrobots-calculator/others/black-market-superchest.html)
 
 ---
 
