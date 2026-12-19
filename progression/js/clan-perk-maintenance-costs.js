@@ -1,6 +1,6 @@
-import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.19.2';
-import { resetInputs, resetCheckboxes, handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.19.2';
-import { getSurchargesByMemberCount, applySurchargePercentage } from '/warrobots-calculator/js/modifier-helper.js?v=1.19.2';
+import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.19.3';
+import { resetInputs, resetCheckboxes, handleTotalSummaryElement, shareLink, importInputsFromUrl } from '/warrobots-calculator/js/input-helper.js?v=1.19.3';
+import { getSurchargesByMemberCount, applySurchargePercentage } from '/warrobots-calculator/js/modifier-helper.js?v=1.19.3';
 
 function syncData() {
     const inputClanMemberCount = document.getElementById('inputClanMemberCount');
@@ -119,7 +119,7 @@ function initContainers() {
     }
 }
 
-function handleMainClick(e) {
+async function handleMainClick(e) {
     if (e.target.matches('#buttonResetModifiers')) {
         resetModifiers();
     }
@@ -128,6 +128,9 @@ function handleMainClick(e) {
     }
     else if (e.target.matches('#buttonPresetClanPerkMaintenance')) {
         presetClanPerkMaintenance(0);
+    }
+    else if (e.target.matches('#shareLink')) {
+        await shareLink(e.target);
     }
 }
 
@@ -154,11 +157,11 @@ function handlePopover() {
     const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl));
 }
 
-function init() {
+async function init() {
     initContainers();
     setListeners();
     handlePopover();
-    syncData();
+    await importInputsFromUrl(syncData);
 }
 
 const TYPES = ['ClanPerkMaintenance'];
