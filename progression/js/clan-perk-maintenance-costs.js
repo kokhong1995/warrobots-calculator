@@ -1,6 +1,6 @@
-import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.19.1';
-import { resetInputs, resetCheckboxes, handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.19.1';
-import { getSurchargesByMemberCount, applySurchargePercentage } from '/warrobots-calculator/js/modifier-helper.js?v=1.19.1';
+import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.19.2';
+import { resetInputs, resetCheckboxes, handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.19.2';
+import { getSurchargesByMemberCount, applySurchargePercentage } from '/warrobots-calculator/js/modifier-helper.js?v=1.19.2';
 
 function syncData() {
     const inputClanMemberCount = document.getElementById('inputClanMemberCount');
@@ -51,7 +51,7 @@ function resetModifiers() {
 
 function resetClanPerkMaintenance(index) {
     resetCheckboxes([`#container${TYPES[index]} input[type="checkbox"]`]);
-    resetInputs([`#container${TYPES[index]} .levels`], '1 selected', syncData);
+    resetInputs([`#container${TYPES[index]} .levels`], 1, syncData);
 }
 
 function presetClanPerkMaintenance(index) {
@@ -86,7 +86,7 @@ function initContainers() {
             dropdownHTML = `<select class="form-select form-select-sm w-auto levels sync-data" id="inputLevel${TYPES[i]}_${j}" data-target="inputSwitch${TYPES[i]}_${j}" aria-label="${DS_MAIN[i][j].name}">`;
             for (k = 0; k < DS_MAIN[i][j].levels.length; k++) {
                 if (DS_MAIN[i][j].levels[k].active === true) {
-                    dropdownHTML += `<option value="${DS_MAIN[i][j].levels[k].level}${k === 0 ? ' selected' : ''}">Level ${DS_MAIN[i][j].levels[k].level}</option>`;
+                    dropdownHTML += `<option value="${DS_MAIN[i][j].levels[k].level}"${k === 0 ? ' selected' : ''}>Level ${DS_MAIN[i][j].levels[k].level}</option>`;
                 }
             }
             dropdownHTML += '</select>';

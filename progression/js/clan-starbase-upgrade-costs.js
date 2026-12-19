@@ -1,5 +1,5 @@
-import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.19.1';
-import { handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.19.1';
+import { toInt, thousandSeperator, getStrAmount } from '/warrobots-calculator/js/data-helper.js?v=1.19.2';
+import { handleTotalSummaryElement } from '/warrobots-calculator/js/input-helper.js?v=1.19.2';
 
 function getFormData() {
     const formData = { initialLevel: 0, targetLevel: 0, citadelLevel: 0, totalThorium: 0, inputs: {} };
